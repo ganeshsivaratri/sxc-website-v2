@@ -375,3 +375,127 @@
 .outreach-card {
   overflow: hidden;
 }
+
+/* === HERO v2 — blue gradient band, framed photo, chips === */
+.outreach-hero2 {
+  background:
+    radial-gradient(600px 300px at 85% -50px, rgba(211, 253, 81, 0.35), transparent 60%),
+    radial-gradient(700px 380px at 8% 110%, rgba(255, 255, 255, 0.14), transparent 60%),
+    linear-gradient(160deg, #2b12ff 0%, var(--blue) 45%, #0d02a8 100%);
+  padding: 3.4rem 1.25rem 3.2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.outreach-hero2::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1.5px, transparent 1.5px);
+  background-size: 26px 26px;
+  pointer-events: none;
+}
+
+.outreach-hero2-inner {
+  position: relative;
+  max-width: 1080px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.outreach-hero2 h1 {
+  color: #fff;
+  font-size: clamp(2.1rem, 5.6vw, 3.6rem);
+  font-weight: 950;
+  line-height: 1.05;
+  margin: 1.1rem 0 0;
+}
+
+.outreach-hero2 h1 span {
+  color: var(--lime);
+  display: block;
+}
+
+.outreach-sub2 {
+  max-width: 640px;
+  margin: 1.05rem auto 0;
+  font-size: 1.03rem;
+  line-height: 1.65;
+  color: rgb(255 255 255 / 78%);
+}
+
+.outreach-hero-photo {
+  position: relative;
+  max-width: 920px;
+  margin: 2.3rem auto 0;
+}
+
+.outreach-hero-photo img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+  border: 6px solid #fff;
+  border-radius: 26px;
+  box-shadow: 0 34px 60px rgba(5, 2, 60, 0.45);
+}
+
+.outreach-chip {
+  position: absolute;
+  bottom: 16px;
+  background: var(--dark);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 850;
+  padding: 0.5rem 0.9rem;
+  border-radius: 99px;
+  box-shadow: 0 10px 22px rgba(5, 2, 60, 0.35);
+}
+
+.outreach-chip--left {
+  left: 16px;
+  background: var(--lime);
+  color: var(--dark);
+}
+
+.outreach-chip--right {
+  right: 16px;
+}
+
+@media (max-width: 640px) {
+  .outreach-chip--right {
+    display: none;
+  }
+  .outreach-hero2 {
+    padding-top: 2.4rem;
+  }
+}
+
+/* === MARQUEE v2 — fade edges, two rows, hover zoom === */
+.outreach-marquee {
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+  display: grid;
+  gap: 10px;
+}
+
+.outreach-marquee-track--reverse {
+  animation-direction: reverse;
+}
+
+.outreach-marquee-track img {
+  transition: transform 0.35s ease;
+}
+
+.outreach-marquee-track img:hover {
+  transform: scale(1.07);
+}
+
+/* Card accent on hover */
+.outreach-card {
+  border-top: 4px solid transparent;
+}
+
+.outreach-card:hover {
+  border-top-color: var(--blue);
+}

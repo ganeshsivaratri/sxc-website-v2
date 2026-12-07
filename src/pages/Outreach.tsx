@@ -48,26 +48,34 @@ export default function Outreach() {
   return (
     <main className="outreach-page">
       {/* HERO */}
-      <section className="outreach-hero">
-        <span className="outreach-pill">● On The Ground</span>
-        <h1>
-          We Don't Wait For Students.
-          <span> We Go And Meet Them.</span>
-        </h1>
-        <p className="outreach-sub">
-          College to college, classroom to classroom — SintraX Creations reaches
-          students personally and explains everything face to face.
-        </p>
-        <img className="outreach-hero-img" src={heroImg} alt="SXC classroom session in progress" />
-        <p className="outreach-hero-caption">
-          Classroom session — Sir C R Reddy College of Engineering, Eluru
-        </p>
+      <section className="outreach-hero2">
+        <div className="outreach-hero2-inner">
+          <span className="outreach-pill">● On The Ground</span>
+          <h1>
+            We Don't Wait For Students.
+            <span> We Go And Meet Them.</span>
+          </h1>
+          <p className="outreach-sub2">
+            College to college, classroom to classroom — SintraX Creations reaches
+            students personally and explains everything face to face.
+          </p>
+          <div className="outreach-hero-photo">
+            <img src={heroImg} alt="SXC classroom session in progress" />
+            <span className="outreach-chip outreach-chip--left">Live Classroom Session</span>
+            <span className="outreach-chip outreach-chip--right">Sir C R Reddy College · Eluru</span>
+          </div>
+        </div>
       </section>
 
-      {/* PHOTO MARQUEE */}
+      {/* PHOTO MARQUEE — two rows, opposite directions */}
       <div className="outreach-marquee" aria-hidden="true">
         <div className="outreach-marquee-track">
-          {[...marqueePhotos, ...marqueePhotos].map((src, i) => (
+          {[...marqueePhotos.slice(0, 8), ...marqueePhotos.slice(0, 8)].map((src, i) => (
+            <img key={i} src={src} alt="" loading="lazy" />
+          ))}
+        </div>
+        <div className="outreach-marquee-track outreach-marquee-track--reverse">
+          {[...marqueePhotos.slice(8), ...marqueePhotos.slice(8)].map((src, i) => (
             <img key={i} src={src} alt="" loading="lazy" />
           ))}
         </div>
