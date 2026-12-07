@@ -82,6 +82,12 @@ function HomeHero() {
           employers look for.
         </p>
 
+        <ul className="home-hero__chips" aria-label="Program facts">
+          <li>45-Day Program</li>
+          <li>Team of 3–4</li>
+          <li>Live Project + Portfolio</li>
+        </ul>
+
         <ul className="home-hero__benefits">
           <li>
             <span className="home-benefit-check" aria-hidden="true">✓</span>
