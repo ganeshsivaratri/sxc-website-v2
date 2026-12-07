@@ -1,19 +1,26 @@
 import { Link } from 'react-router-dom'
 import './Outreach.css'
-import visitImg from '../assets/images/outreach/visit.webp'
-import classroomImg from '../assets/images/outreach/classroom.webp'
-import meetingImg from '../assets/images/outreach/meeting.webp'
-import planningImg from '../assets/images/outreach/planning.webp'
-import oneToOneImg from '../assets/images/journey-join.webp'
-import sessionImg from '../assets/images/benefits-team.webp'
+import heroImg from '../assets/images/outreach/real-hero.webp'
+import real1 from '../assets/images/outreach/real-1.webp'
+import real2 from '../assets/images/outreach/real-2.webp'
+import real3 from '../assets/images/outreach/real-3.webp'
+import real4 from '../assets/images/outreach/real-4.webp'
+import real5 from '../assets/images/outreach/real-5.webp'
+import real6 from '../assets/images/outreach/real-6.webp'
+import real7 from '../assets/images/outreach/real-7.webp'
+import real8 from '../assets/images/outreach/real-8.webp'
+import real9 from '../assets/images/outreach/real-9.webp'
 
 const moments = [
-  { img: visitImg, caption: 'College Visits', text: 'We walk into colleges ourselves — no waiting for students to find us.' },
-  { img: classroomImg, caption: 'Classroom Talks', text: 'Short, clear talks inside real classrooms, in simple words.' },
-  { img: meetingImg, caption: 'Meeting Students', text: 'Canteen, corridor, campus — we meet students where they are.' },
-  { img: oneToOneImg, caption: 'One-to-One Talks', text: 'Every doubt answered personally, before anyone decides.' },
-  { img: sessionImg, caption: 'Student Sessions', text: 'Open sessions where students ask anything about building real projects.' },
-  { img: planningImg, caption: 'Planning With CRs', text: 'Class representatives help us reach every section, fairly.' },
+  { img: real3, caption: 'Showing Real Projects', text: 'The SXC website and live projects, shown on the classroom projector itself.' },
+  { img: real4, caption: 'Classroom Talks', text: 'Short, clear talks inside real classrooms, in simple words.' },
+  { img: real6, caption: 'Full-Class Sessions', text: 'Whole sections at once — every student hears it directly from us.' },
+  { img: real2, caption: 'Questions, Answered Live', text: 'Students stand up and ask. We answer there itself, no scripts.' },
+  { img: real1, caption: 'Students Speak Too', text: 'Student volunteers join us at the front and share their side.' },
+  { img: real7, caption: 'Face to Face', text: 'No stage, no distance — we stand in the classroom aisle and talk.' },
+  { img: real5, caption: 'Explaining SXC', text: 'What students build, how teams work, what they walk away with.' },
+  { img: real8, caption: 'Every Doubt, Answered', text: 'Fees, time, laptops, teams — every doubt cleared before any decision.' },
+  { img: real9, caption: 'Open Discussion', text: 'We stay back after the talk for one-to-one questions.' },
 ]
 
 const steps = [
@@ -37,7 +44,10 @@ export default function Outreach() {
           College to college, classroom to classroom — SintraX Creations reaches
           students personally and explains everything face to face.
         </p>
-        <img className="outreach-hero-img" src={visitImg} alt="Students on a college campus" />
+        <img className="outreach-hero-img" src={heroImg} alt="SXC classroom session in progress" />
+        <p className="outreach-hero-caption">
+          Classroom session — Sir C R Reddy College of Engineering, Eluru
+        </p>
       </section>
 
       {/* STRIP */}

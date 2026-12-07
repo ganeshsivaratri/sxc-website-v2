@@ -59,6 +59,13 @@
   box-shadow: 0 26px 50px rgba(11, 14, 27, 0.2);
 }
 
+.outreach-hero-caption {
+  margin: 0.8rem auto 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: rgb(11 14 27 / 55%);
+}
+
 .outreach-strip {
   background: var(--blue);
   color: #fff;
