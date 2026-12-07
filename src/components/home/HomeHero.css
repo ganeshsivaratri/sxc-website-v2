@@ -1194,9 +1194,4 @@
   border-radius: 99px;
 }
 
-@media (max-width: 640px) {
-  .home-hero__description,
-  .home-hero__benefits {
-    padding-right: 58px;
-  }
-}
+
