@@ -464,16 +464,16 @@ export const projects: Project[] = [
 
 
   /* -------------------------------------------------------
-     PROJECT 05 - COLLEGE MEMORIES
-     College Memories Platform
+     PROJECT 05 - MEMORY WALL
+     Memory Wall Platform
      ------------------------------------------------------- */
 
   {
     number: '05',
     code: 'SXCOD5',
-    name: 'College Memories',
+    name: 'Memory Wall',
 
-    category: 'COLLEGE MEMORIES PLATFORM',
+    category: 'MEMORY WALL PLATFORM',
     team: '3 students + 1 SXC member',
 
     description:
@@ -499,7 +499,7 @@ export const projects: Project[] = [
     tagline: 'College Days Fade. Memories Stay.',
 
     overview:
-      'College Memories is centred on preserving the experiences that make college life meaningful. Students can collect photos and videos, organise memories into albums and timelines, and revisit moments connected to friends, batches, events and campus life. The initial reach target is 2,000 students.',
+      'Memory Wall is centred on preserving the experiences that make college life meaningful. Students can collect photos and videos, organise memories into albums and timelines, and revisit moments connected to friends, batches, events and campus life. The initial reach target is 2,000 students.',
 
     modules: [
       'Student Profiles',
@@ -528,7 +528,7 @@ export const projects: Project[] = [
     images: [
       {
         src: image('sxcod5/image-1-college-memories-vision.webp'),
-        title: 'College Memories Vision',
+        title: 'Memory Wall Vision',
         caption: 'The platform concept and student memories experience.',
       },
       {
