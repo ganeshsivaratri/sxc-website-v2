@@ -32,9 +32,12 @@ export type Project = {
   technologies: string[]
   tagline: string
   overview: string
+  problem: string
   modules: string[]
   learning: string[]
   teamPlan: string
+  timeline: { phase: string; days: string; work: string }[]
+  memberWork: { member: string; work: string }[]
   images: ProjectImage[]
 }
 
@@ -117,6 +120,9 @@ export const projects: Project[] = [
     overview:
       'Memory Wall is centred on preserving the experiences that make college life meaningful. Students can collect photos and videos, organise memories into albums and timelines, and revisit moments connected to friends, batches, events and campus life. The initial reach target is 2,000 students.',
 
+    problem:
+      'When college ends, class photos and memories stay scattered across phones and chat groups - and within a few years, most are lost. There is no single place where a class can keep its four years, its faculty and its moments together.',
+
     modules: [
       'Student Profiles',
       'Photo & Video Memories Gallery',
@@ -140,6 +146,21 @@ export const projects: Project[] = [
 
     teamPlan:
       '3 students and 1 SXC member. The initial community reach target is 2,000 students; this is a target, not a current user count.',
+
+  timeline: [
+    { phase: 'Design & Setup', days: 'Days 1-7', work: 'Finalise the wall design, set up the project and plan the database for colleges, batches and tiles.' },
+    { phase: 'Build - Part 1', days: 'Days 8-21', work: 'Build the home page, colleges list and class wall with the real data structure.' },
+    { phase: 'Build - Part 2', days: 'Days 22-35', work: 'Build the claim flow, photo uploads, tile pages and the admin dashboard.' },
+    { phase: 'Testing & Pilot', days: 'Days 36-42', work: 'Pilot with one real class, collect feedback and fix real-usage issues.' },
+    { phase: 'Demo & Launch', days: 'Days 43-45', work: 'Demo Day presentation and launch readiness for the January 2027 launch.' },
+  ],
+  memberWork: [
+    { member: 'Member 1', work: 'Student Profiles and Friends & Batch Spaces - profile pages and the batch and class structure.' },
+    { member: 'Member 2', work: 'Photo & Video Memories Gallery, Albums & Collections and Media Storage - uploads, storage and gallery experience.' },
+    { member: 'Member 3', work: 'College & Year Timeline, Events & Highlights and Favourite Moments.' },
+    { member: 'Member 4', work: 'Community Sharing, Administration & Moderation, plus testing and deployment.' },
+  ],
+
 
     images: [
       {
@@ -211,6 +232,9 @@ export const projects: Project[] = [
     overview:
       'Padharaksha is planned as a connected B2B footwear ecosystem. Retailers can discover suppliers, compare wholesale products, negotiate and place bulk orders. Connected inventory and web dashboard tools support supplier and business operations.',
 
+    problem:
+      'Small footwear retailers cannot easily find verified wholesale suppliers or compare prices. Bulk orders run on phone calls and paper - no catalogue, no price clarity and no order tracking for either side.',
+
     modules: [
       'B2B Marketplace App',
       'Product Catalogue & Variants',
@@ -234,6 +258,21 @@ export const projects: Project[] = [
 
     teamPlan:
       '10 students across mobile app, inventory, dashboard, backend, UI/UX and QA responsibilities.',
+
+  timeline: [
+    { phase: 'Design & Setup', days: 'Days 1-7', work: 'Finalise marketplace flows, set up the project and plan data for products, suppliers and orders.' },
+    { phase: 'Build - Part 1', days: 'Days 8-21', work: 'Build supplier discovery, product catalogue with variants and price comparison.' },
+    { phase: 'Build - Part 2', days: 'Days 22-35', work: 'Build chat and negotiation, bulk ordering, order tracking and inventory.' },
+    { phase: 'Testing & Pilot', days: 'Days 36-42', work: 'Test full order cycles with sample suppliers and retailers, fix issues.' },
+    { phase: 'Demo & Launch', days: 'Days 43-45', work: 'Demo Day presentation and a launch-ready B2B marketplace build.' },
+  ],
+  memberWork: [
+    { member: 'Member 1', work: 'B2B Marketplace App and Product Catalogue & Variants - the retailer-facing shopping experience.' },
+    { member: 'Member 2', work: 'Supplier Discovery & Verification and Wholesale Price Comparison.' },
+    { member: 'Member 3', work: 'Chat & Negotiation, Bulk Ordering and Order Tracking.' },
+    { member: 'Member 4', work: 'Stock & Inventory Management, Admin Dashboard and Business Analytics, plus testing.' },
+  ],
+
 
     images: [
       {
@@ -307,6 +346,9 @@ export const projects: Project[] = [
     overview:
       'LocoRide is a proposed bike-taxi platform with passenger and captain experiences. The planned system covers ride requests, captain acceptance, trip tracking, payments and operational administration.',
 
+    problem:
+      'In smaller cities, passengers have no simple and reliable bike-taxi option, and local bike owners have no organised platform to earn from their own vehicles.',
+
     modules: [
       'Passenger App',
       'Captain App',
@@ -330,6 +372,21 @@ export const projects: Project[] = [
 
     teamPlan:
       '5 students across passenger app, captain app, backend/integrations and testing.',
+
+  timeline: [
+    { phase: 'Design & Setup', days: 'Days 1-7', work: 'Finalise ride flows for passenger and captain, set up the project and plan trip and payment data.' },
+    { phase: 'Build - Part 1', days: 'Days 8-21', work: 'Build the passenger app, captain app and ride request and acceptance flow.' },
+    { phase: 'Build - Part 2', days: 'Days 22-35', work: 'Build live ride tracking, navigation, fare and payment flow, earnings and withdrawals.' },
+    { phase: 'Testing & Pilot', days: 'Days 36-42', work: 'Test complete ride cycles with sample captains, fix issues.' },
+    { phase: 'Demo & Launch', days: 'Days 43-45', work: 'Demo Day presentation and a launch-ready ride platform build.' },
+  ],
+  memberWork: [
+    { member: 'Member 1', work: 'Passenger App and Ride Request & Acceptance - the booking experience.' },
+    { member: 'Member 2', work: 'Captain App, ride acceptance and Captain Earnings.' },
+    { member: 'Member 3', work: 'Live Ride Tracking, Navigation, Fare & Payment Flow and Withdrawals.' },
+    { member: 'Member 4', work: 'Admin Dashboard and Ride & User Management, plus testing.' },
+  ],
+
 
     images: [
       {
@@ -403,6 +460,9 @@ export const projects: Project[] = [
     overview:
       'Linker brings together a mobile rewards experience and a web URL-shortening service. The proposed scope includes task verification, rewards and withdrawal workflows alongside short-link creation, redirects and click analytics.',
 
+    problem:
+      'Reward and task apps are scattered and hard to trust, and sharing long links looks unprofessional with no way to track clicks. Users need one simple, trusted place for both.',
+
     modules: [
       'Mobile Registration & Profiles',
       'Task-Based Earning',
@@ -426,6 +486,21 @@ export const projects: Project[] = [
 
     teamPlan:
       '8 students across mobile, URL web app, backend, admin dashboards, integration and QA.',
+
+  timeline: [
+    { phase: 'Design & Setup', days: 'Days 1-7', work: 'Finalise task, wallet and link flows, set up the project and plan rewards and click data.' },
+    { phase: 'Build - Part 1', days: 'Days 8-21', work: 'Build mobile registration and profiles, task-based earning and watch & earn.' },
+    { phase: 'Build - Part 2', days: 'Days 22-35', work: 'Build the reward wallet, transactions, withdrawals, URL shortening and click tracking.' },
+    { phase: 'Testing & Pilot', days: 'Days 36-42', work: 'Test earning and withdrawal cycles and link redirects, fix issues.' },
+    { phase: 'Demo & Launch', days: 'Days 43-45', work: 'Demo Day presentation and a launch-ready build.' },
+  ],
+  memberWork: [
+    { member: 'Member 1', work: 'Mobile Registration & Profiles and Referrals & Notifications.' },
+    { member: 'Member 2', work: 'Task-Based Earning and Watch & Earn - the earning experience.' },
+    { member: 'Member 3', work: 'Reward Wallet, Transaction History and Withdrawal Requests.' },
+    { member: 'Member 4', work: 'URL Shortening, Redirect & Click Tracking and Admin Workflows, plus testing.' },
+  ],
+
 
     images: [
       {
@@ -499,6 +574,9 @@ export const projects: Project[] = [
     overview:
       'The Customisable Dashboard System is planned as a web-first dashboard builder. Users can start from templates, arrange widgets, connect data sources and share dashboards privately or with teams.',
 
+    problem:
+      'Every small business and student team needs dashboards to see its data clearly, but building one from scratch takes weeks, and existing tools are rigid and costly to change.',
+
     modules: [
       'Dashboard Workspace',
       'Template Library',
@@ -522,6 +600,21 @@ export const projects: Project[] = [
 
     teamPlan:
       '8 students across frontend, backend, integrations, UI/UX, testing and deployment.',
+
+  timeline: [
+    { phase: 'Design & Setup', days: 'Days 1-7', work: 'Finalise the builder experience, set up the project and plan widget and data models.' },
+    { phase: 'Build - Part 1', days: 'Days 8-21', work: 'Build the dashboard workspace, template library and drag-and-drop builder.' },
+    { phase: 'Build - Part 2', days: 'Days 22-35', work: 'Build the widget library, custom widget builder and API and database integrations.' },
+    { phase: 'Testing & Pilot', days: 'Days 36-42', work: 'Test with real sample data, themes, sharing and exports, fix issues.' },
+    { phase: 'Demo & Launch', days: 'Days 43-45', work: 'Demo Day presentation and a launch-ready dashboard builder.' },
+  ],
+  memberWork: [
+    { member: 'Member 1', work: 'Dashboard Workspace and Template Library - the starting experience.' },
+    { member: 'Member 2', work: 'Drag-and-Drop Builder and Widget Library - the core builder.' },
+    { member: 'Member 3', work: 'Custom Widget Builder and API & Database Integrations.' },
+    { member: 'Member 4', work: 'Theme Customisation, Sharing & Permissions, Export & Reports and Workspace Management, plus testing.' },
+  ],
+
 
     images: [
       {

@@ -13,7 +13,7 @@ function ProjectGallery({
   return (
     <section className="project-detail-section">
       <span className="project-detail-eyebrow">
-        02 / PROJECT GALLERY
+        03 / PROJECT GALLERY
       </span>
 
       <h2>Explore the Project</h2>
@@ -182,6 +182,16 @@ function ProjectDetails({
           <p>{project.overview}</p>
         </section>
 
+        <section className="project-detail-section">
+          <span className="project-detail-eyebrow">
+            02 / PROBLEM STATEMENT
+          </span>
+
+          <h2>The Problem It Solves</h2>
+
+          <p>{project.problem}</p>
+        </section>
+
         <ProjectGallery
           images={project.images}
           onSelectImage={onSelectImage}
@@ -189,7 +199,7 @@ function ProjectDetails({
 
         <section className="project-detail-section">
           <span className="project-detail-eyebrow">
-            03 / FEATURES
+            04 / FEATURES
           </span>
 
           <h2>Core Modules</h2>
@@ -203,7 +213,31 @@ function ProjectDetails({
 
         <section className="project-detail-section">
           <span className="project-detail-eyebrow">
-            04 / STUDENT LEARNING
+            05 / TIMELINE
+          </span>
+
+          <h2>45-Day Build Timeline</h2>
+
+          <div className="project-detail-reasons">
+            {project.timeline.map((step) => (
+              <article key={step.phase}>
+                <span>{step.days.replace('Days ', 'D')}</span>
+
+                <div>
+                  <h3>
+                    {step.phase} · {step.days}
+                  </h3>
+
+                  <p>{step.work}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="project-detail-section">
+          <span className="project-detail-eyebrow">
+            06 / STUDENT LEARNING
           </span>
 
           <h2>What Students Can Learn</h2>
@@ -228,12 +262,30 @@ function ProjectDetails({
 
         <section className="project-detail-section">
           <span className="project-detail-eyebrow">
-            05 / TEAM & TECHNOLOGY
+            07 / TEAM & TECHNOLOGY
           </span>
 
           <h2>Team Requirements</h2>
 
           <p>{project.teamPlan}</p>
+
+          <h3 className="project-detail-subheading">
+            What each member builds
+          </h3>
+
+          <div className="project-detail-reasons">
+            {project.memberWork.map((item) => (
+              <article key={item.member}>
+                <span>{item.member.replace('Member ', 'M')}</span>
+
+                <div>
+                  <h3>{item.member}</h3>
+
+                  <p>{item.work}</p>
+                </div>
+              </article>
+            ))}
+          </div>
 
           <h3 className="project-detail-subheading">
             Proposed technology stack
