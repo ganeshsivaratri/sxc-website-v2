@@ -1,6 +1,6 @@
 
 import './PlansBeyondHero.css'
-import heroImage from '../../assets/images/planpointing.webp'
+import heroImage from '../../assets/images/plans-hero-team.webp'
 
 export default function PlansBeyondHero() {
   return (
@@ -38,7 +38,7 @@ export default function PlansBeyondHero() {
             <img
               className="plans-hero-image"
               src={heroImage}
-              alt="Student presenting the available project plans"
+              alt="Students planning their project roadmap together"
             />
           </div>
 

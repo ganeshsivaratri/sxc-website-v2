@@ -1155,3 +1155,6 @@
     animation: none;
   }
 }
+
+/* Eyebrow dot: keep it a small round dot, not a stretched oval */
+.home-eyebrow__line { flex: 0 0 8px; width: 8px; }

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import studentImage from '../../assets/images/sxc-student.webp'
+import studentImage from '../../assets/images/whatis-team.webp'
 import './WhatIsSXC.css'
 
 function WebsiteIcon() {
@@ -137,7 +137,7 @@ function WhatIsSXC() {
 
             <img
               src={studentImage}
-              alt="Student thinking about ideas while holding a laptop"
+              alt="Students building a real project together"
               className="sxc-about__student"
             />
 

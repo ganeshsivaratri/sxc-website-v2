@@ -1,4 +1,4 @@
-import heroImage from '../../assets/images/sxc-pointingdown.webp'
+import heroImage from '../../assets/images/projects-hero-team.webp'
 import './ProjectsHero.css'
 
 export default function ProjectsHero() {
@@ -35,16 +35,11 @@ export default function ProjectsHero() {
         </div>
 
         <div className="projects-hero-visual">
-          <div className="projects-hero-circle" />
-
           <img
             src={heroImage}
-            alt="SXC student holding a laptop"
+            alt="SXC students presenting their live project"
             className="projects-hero-character"
           />
-
-          <div className="projects-question-mark">?</div>
-          <div className="projects-question-marks">???</div>
         </div>
       </div>
 

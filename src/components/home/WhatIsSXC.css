@@ -556,3 +556,17 @@
     transition: none;
   }
 }
+
+/* === Startup photo card (replaces character + lime circle) === */
+.sxc-about__visual { height: auto; }
+.sxc-about__visual-circle { display: none; }
+.sxc-about__student {
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  border-radius: 26px;
+  box-shadow: 0 26px 50px rgba(0, 0, 40, 0.35);
+}

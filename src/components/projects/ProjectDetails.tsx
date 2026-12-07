@@ -219,9 +219,9 @@ function ProjectDetails({
           <h2>45-Day Build Timeline</h2>
 
           <div className="project-detail-reasons">
-            {project.timeline.map((step) => (
+            {project.timeline.map((step, index) => (
               <article key={step.phase}>
-                <span>{step.days.replace('Days ', 'D')}</span>
+                <span>0{index + 1}</span>
 
                 <div>
                   <h3>
