@@ -1051,3 +1051,107 @@
     transform: translateX(-50%);
   }
 }
+
+/* =====================================================
+   HERO LAYOUT v4 — professional photo card.
+   Replaces the character cutout + speech bubble:
+   one framed team photo, rotating question as a
+   dark pill overlaid on the photo.
+   ===================================================== */
+
+.home-hero__visual {
+  align-self: center;
+  justify-content: center;
+  min-height: 0;
+  padding-top: 0;
+}
+
+.home-hero__visual::before {
+  display: none;
+}
+
+.home-hero__photo {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 3px solid var(--dark);
+  border-radius: 26px;
+  box-shadow: 0 26px 50px rgba(11, 14, 27, 0.22);
+  animation: home-character-in 900ms cubic-bezier(0.22, 0.61, 0.36, 1) 250ms both;
+}
+
+.home-hero__question {
+  position: absolute;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  z-index: 2;
+
+  width: max-content;
+  max-width: calc(100% - 28px);
+  padding: 0.75rem 1.2rem;
+
+  border-radius: 999px;
+  background: var(--dark);
+  color: #ffffff;
+  text-align: center;
+
+  box-shadow: 0 14px 28px rgba(11, 14, 27, 0.3);
+}
+
+.home-hero__question-text {
+  display: block;
+  font-size: clamp(0.82rem, 1.3vw, 1.05rem);
+  font-weight: 800;
+  line-height: 1.45;
+  animation: home-question-in 300ms ease both;
+}
+
+.home-hero__question-text mark {
+  padding: 0;
+  background: none;
+  color: var(--lime);
+}
+
+@media (max-width: 600px) {
+  .home-hero {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "eyebrow"
+      "title"
+      "visual"
+      "description"
+      "benefits"
+      "actions"
+      "tagline";
+  }
+
+  .home-hero__visual {
+    margin-top: 1.4rem;
+    padding-top: 0;
+  }
+
+  .home-hero__photo {
+    max-width: none;
+    aspect-ratio: 16 / 11;
+    border-radius: 20px;
+  }
+
+  .home-hero__question {
+    bottom: 12px;
+    padding: 0.6rem 0.95rem;
+  }
+
+  .home-hero__question-text {
+    font-size: 0.8rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-hero__photo,
+  .home-hero__question-text {
+    animation: none;
+  }
+}

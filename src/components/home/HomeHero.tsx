@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import heroCharacter from '../../assets/my-heroimg.webp'
+import heroTeam from '../../assets/hero-team.webp'
 import './HomeHero.css'
 
 const questions = [
@@ -58,22 +58,22 @@ function HomeHero() {
         </h1>
 
         <div className="home-hero__visual">
-          <div className="home-speech" aria-live="polite">
+          <img
+            className="home-hero__photo"
+            src={heroTeam}
+            alt="SXC students building a real project together"
+            fetchPriority="high"
+          />
+
+          <div className="home-hero__question" aria-live="polite">
             <span
-              className="home-speech__text"
+              className="home-hero__question-text"
               key={questionIndex}
               aria-label={questionLabels[questionIndex]}
             >
               {questions[questionIndex]}
             </span>
           </div>
-
-          <img
-            className="home-hero__character"
-            src={heroCharacter}
-            alt="Student holding a laptop and pointing upward"
-            fetchPriority="high"
-          />
         </div>
 
         <p className="home-hero__description">
