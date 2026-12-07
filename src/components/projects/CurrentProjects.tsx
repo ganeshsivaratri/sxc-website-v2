@@ -80,13 +80,108 @@ const image = (file: string): string => {
 export const projects: Project[] = [
 
   /* -------------------------------------------------------
-     PROJECT 01 - PADHARAKSHA
-     B2B Footwear Marketplace
+     PROJECT 01 - MEMORY WALL
+     Memory Wall Platform
      ------------------------------------------------------- */
 
   {
     number: '01',
     code: 'SXCOD1',
+    name: 'Memory Wall',
+
+    category: 'MEMORY WALL PLATFORM',
+    team: '3 students + 1 SXC member',
+
+    description:
+      'A student-focused platform to capture, organise, share and relive memorable moments from college life.',
+
+    targetUsers: 'College students across UG & PG',
+
+    highlights: [
+      'Memories Gallery',
+      'Friends & Batches',
+      'College Timeline',
+    ],
+
+    technologies: [
+      'React',
+      'Tailwind CSS',
+      'Node.js',
+      'Express',
+      'MongoDB',
+      'Cloudinary',
+    ],
+
+    tagline: 'College Days Fade. Memories Stay.',
+
+    overview:
+      'Memory Wall is centred on preserving the experiences that make college life meaningful. Students can collect photos and videos, organise memories into albums and timelines, and revisit moments connected to friends, batches, events and campus life. The initial reach target is 2,000 students.',
+
+    modules: [
+      'Student Profiles',
+      'Photo & Video Memories Gallery',
+      'Albums & Collections',
+      'Friends & Batch Spaces',
+      'College & Year Timeline',
+      'Events & Highlights',
+      'Favourite Moments',
+      'Community Sharing',
+      'Media Storage',
+      'Administration & Moderation',
+    ],
+
+    learning: [
+      'Responsive web application development',
+      'Media upload and cloud storage workflows',
+      'User profiles and community features',
+      'Data modelling for albums, batches and timelines',
+      'Privacy, permissions and content moderation',
+    ],
+
+    teamPlan:
+      '3 students and 1 SXC member. The initial community reach target is 2,000 students; this is a target, not a current user count.',
+
+    images: [
+      {
+        src: image('sxcod5/image-1-college-memories-vision.webp'),
+        title: 'Memory Wall Vision',
+        caption: 'The platform concept and student memories experience.',
+      },
+      {
+        src: image('sxcod5/image-2-frontend-experience.webp'),
+        title: 'Frontend Experience',
+        caption: 'Responsive interface direction.',
+      },
+      {
+        src: image('sxcod5/image-3-backend-engineering.webp'),
+        title: 'Backend Engineering',
+        caption: 'Backend services, APIs and data architecture concept.',
+      },
+      {
+        src: image('sxcod5/image-4-target-audience.webp'),
+        title: 'Target Audience',
+        caption: 'Initial reach target of 2,000 college students.',
+      },
+      {
+        src: image('sxcod5/image-5-technology-stack.webp'),
+        title: 'Technology Stack',
+        caption: 'Proposed technologies for the platform.',
+      },
+      {
+        src: image('sxcod5/image-6-team-community.webp'),
+        title: 'Team & Community',
+        caption: 'Student-led collaboration and community vision.',
+      },
+    ],
+  },
+/* -------------------------------------------------------
+     PROJECT 02 - PADHARAKSHA
+     B2B Footwear Marketplace
+     ------------------------------------------------------- */
+
+  {
+    number: '02',
+    code: 'SXCOD2',
     name: 'Padharaksha',
 
     category: 'B2B FOOTWEAR MARKETPLACE',
@@ -176,13 +271,13 @@ export const projects: Project[] = [
 
 
   /* -------------------------------------------------------
-     PROJECT 02 - LOCORIDE
+     PROJECT 03 - LOCORIDE
      Bike Taxi Booking Platform
      ------------------------------------------------------- */
 
   {
-    number: '02',
-    code: 'SXCOD2',
+    number: '03',
+    code: 'SXCOD3',
     name: 'LocoRide',
 
     category: 'BIKE TAXI BOOKING PLATFORM',
@@ -272,13 +367,13 @@ export const projects: Project[] = [
 
 
   /* -------------------------------------------------------
-     PROJECT 03 - LINKER
+     PROJECT 04 - LINKER
      Digital Rewards & URL Shortener
      ------------------------------------------------------- */
 
   {
-    number: '03',
-    code: 'SXCOD3',
+    number: '04',
+    code: 'SXCOD4',
     name: 'Linker',
 
     category: 'DIGITAL REWARDS & URL SHORTENER',
@@ -368,13 +463,13 @@ export const projects: Project[] = [
 
 
   /* -------------------------------------------------------
-     PROJECT 04 - CUSTOMISABLE DASHBOARD SYSTEM
+     PROJECT 05 - CUSTOMISABLE DASHBOARD SYSTEM
      Universal Dashboard Builder
      ------------------------------------------------------- */
 
   {
-    number: '04',
-    code: 'SXCOD4',
+    number: '05',
+    code: 'SXCOD5',
     name: 'Customisable Dashboard System',
 
     category: 'UNIVERSAL DASHBOARD BUILDER',
@@ -463,102 +558,7 @@ export const projects: Project[] = [
   },
 
 
-  /* -------------------------------------------------------
-     PROJECT 05 - MEMORY WALL
-     Memory Wall Platform
-     ------------------------------------------------------- */
-
-  {
-    number: '05',
-    code: 'SXCOD5',
-    name: 'Memory Wall',
-
-    category: 'MEMORY WALL PLATFORM',
-    team: '3 students + 1 SXC member',
-
-    description:
-      'A student-focused platform to capture, organise, share and relive memorable moments from college life.',
-
-    targetUsers: 'College students across UG & PG',
-
-    highlights: [
-      'Memories Gallery',
-      'Friends & Batches',
-      'College Timeline',
-    ],
-
-    technologies: [
-      'React',
-      'Tailwind CSS',
-      'Node.js',
-      'Express',
-      'MongoDB',
-      'Cloudinary',
-    ],
-
-    tagline: 'College Days Fade. Memories Stay.',
-
-    overview:
-      'Memory Wall is centred on preserving the experiences that make college life meaningful. Students can collect photos and videos, organise memories into albums and timelines, and revisit moments connected to friends, batches, events and campus life. The initial reach target is 2,000 students.',
-
-    modules: [
-      'Student Profiles',
-      'Photo & Video Memories Gallery',
-      'Albums & Collections',
-      'Friends & Batch Spaces',
-      'College & Year Timeline',
-      'Events & Highlights',
-      'Favourite Moments',
-      'Community Sharing',
-      'Media Storage',
-      'Administration & Moderation',
-    ],
-
-    learning: [
-      'Responsive web application development',
-      'Media upload and cloud storage workflows',
-      'User profiles and community features',
-      'Data modelling for albums, batches and timelines',
-      'Privacy, permissions and content moderation',
-    ],
-
-    teamPlan:
-      '3 students and 1 SXC member. The initial community reach target is 2,000 students; this is a target, not a current user count.',
-
-    images: [
-      {
-        src: image('sxcod5/image-1-college-memories-vision.webp'),
-        title: 'Memory Wall Vision',
-        caption: 'The platform concept and student memories experience.',
-      },
-      {
-        src: image('sxcod5/image-2-frontend-experience.webp'),
-        title: 'Frontend Experience',
-        caption: 'Responsive interface direction.',
-      },
-      {
-        src: image('sxcod5/image-3-backend-engineering.webp'),
-        title: 'Backend Engineering',
-        caption: 'Backend services, APIs and data architecture concept.',
-      },
-      {
-        src: image('sxcod5/image-4-target-audience.webp'),
-        title: 'Target Audience',
-        caption: 'Initial reach target of 2,000 college students.',
-      },
-      {
-        src: image('sxcod5/image-5-technology-stack.webp'),
-        title: 'Technology Stack',
-        caption: 'Proposed technologies for the platform.',
-      },
-      {
-        src: image('sxcod5/image-6-team-community.webp'),
-        title: 'Team & Community',
-        caption: 'Student-led collaboration and community vision.',
-      },
-    ],
-  },
-]
+  ]
 
 
 /* =========================================================
