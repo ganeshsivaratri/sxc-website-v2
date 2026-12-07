@@ -1,7 +1,7 @@
 
 import './StudentJourneySection1.css'
 
-import joinSXCImage from '../../assets/images/join-sxc.webp'
+import joinSXCImage from '../../assets/images/journey-join.webp'
 import projectAllocationImage from '../../assets/images/phase-2-project-allocation.webp'
 import learnStackImage from '../../assets/images/phase-3-learn-the-stack.webp'
 
@@ -11,7 +11,7 @@ const journeyPhases = [
     title: 'Join SXC',
     subtitle: 'Become a Part of the Community',
     image: joinSXCImage,
-    imageContain: true,
+    imageContain: false,
     imageAlt: 'Student joining the SXC community',
     imagePosition: 'right',
     points: [

@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import './Benefits.css'
-import benefitsGuide from '../assets/images/benefits-scroll-guide.webp'
+import benefitsGuide from '../assets/images/benefits-team.webp'
 import certificateSample from '../assets/images/sxc-certificate-sample.webp'
 import portfolioSample from '../assets/images/sxc-portfolio-sample.webp'
 
@@ -22,8 +22,7 @@ function Benefits() {
         <img
           className="benefits-guide"
           src={benefitsGuide}
-          alt=""
-          aria-hidden="true"
+          alt="SXC students celebrating their project demo day"
         />
       </div>
 
@@ -147,7 +146,7 @@ function Benefits() {
         <div className="benefit-grid">
           <article className="benefit-card benefit-card--blue">
             <h3>Team Experience</h3>
-            <p>A real team of 4–6. Standups, deadlines, weekly demos.</p>
+            <p>A real team of 3–4. Standups, deadlines, weekly demos.</p>
           </article>
 
           <article className="benefit-card benefit-card--lime">

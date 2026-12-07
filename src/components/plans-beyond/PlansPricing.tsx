@@ -57,7 +57,7 @@ const teamPlans: Plan[] = [
     description:
       'For friends who want to grow together. Collaborate on one real-world project and build something meaningful as a team.',
     features: [
-      'Team of 4–6 students',
+      'Team of 3–4 students',
       'One shared real-world B.Tech project',
       'Collaborative project development',
       'Project domain for the team',
@@ -72,7 +72,7 @@ const teamPlans: Plan[] = [
     description:
       'A complete project and portfolio experience for your team, with additional opportunities to grow within SXC.',
     features: [
-      'Team of 4–6 students',
+      'Team of 3–4 students',
       'One shared real-world B.Tech project',
       'Collaborative project development',
       'Live project deployment',
@@ -214,7 +214,7 @@ export default function PlansPricing() {
             <div>
               <strong>Better together. Stronger together.</strong>
               <p>
-                Join with a team of 4–6 students.
+                Join with a team of 3–4 students.
                 All team prices are per person.
               </p>
             </div>
