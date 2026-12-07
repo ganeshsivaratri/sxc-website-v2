@@ -1,0 +1,249 @@
+/* Outreach page — SXC theme: electric blue, lime, white, dark */
+.outreach-page {
+  --blue: #1805f5;
+  --lime: #d3fd51;
+  --dark: #0b0e1b;
+  background: #fff;
+  color: var(--dark);
+  font-family: inherit;
+}
+
+.outreach-hero {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 3.2rem 1.25rem 2.4rem;
+  text-align: center;
+}
+
+.outreach-pill {
+  display: inline-block;
+  background: var(--lime);
+  color: var(--dark);
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.42rem 0.95rem;
+  border-radius: 99px;
+}
+
+.outreach-hero h1 {
+  font-size: clamp(2rem, 5.4vw, 3.4rem);
+  font-weight: 950;
+  line-height: 1.06;
+  margin: 1.1rem 0 0;
+}
+
+.outreach-hero h1 span {
+  color: var(--blue);
+  display: block;
+}
+
+.outreach-sub {
+  max-width: 620px;
+  margin: 1rem auto 0;
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: rgb(11 14 27 / 66%);
+}
+
+.outreach-hero-img {
+  width: 100%;
+  max-width: 920px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin: 2rem auto 0;
+  display: block;
+  border: 3px solid var(--dark);
+  border-radius: 26px;
+  box-shadow: 0 26px 50px rgba(11, 14, 27, 0.2);
+}
+
+.outreach-strip {
+  background: var(--blue);
+  color: #fff;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  padding: 0.9rem 1rem;
+  font-weight: 850;
+  font-size: 0.95rem;
+}
+
+.outreach-strip i {
+  color: var(--lime);
+  font-style: normal;
+}
+
+.outreach-moments,
+.outreach-steps {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 0.5rem;
+}
+
+.outreach-moments h2,
+.outreach-steps h2 {
+  font-size: clamp(1.6rem, 4vw, 2.3rem);
+  font-weight: 950;
+  text-align: center;
+  margin: 0 0 1.8rem;
+}
+
+.outreach-moments h2 span,
+.outreach-steps h2 span {
+  color: var(--blue);
+}
+
+.outreach-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.1rem;
+}
+
+.outreach-card {
+  margin: 0;
+  border: 2px solid rgb(11 14 27 / 10%);
+  border-radius: 20px;
+  overflow: hidden;
+  background: #fff;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.outreach-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 36px rgba(11, 14, 27, 0.14);
+}
+
+.outreach-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.outreach-card figcaption {
+  padding: 0.9rem 1rem 1.05rem;
+}
+
+.outreach-card strong {
+  font-size: 1rem;
+  font-weight: 900;
+}
+
+.outreach-card p {
+  margin: 0.35rem 0 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: rgb(11 14 27 / 62%);
+}
+
+.outreach-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.1rem;
+}
+
+.outreach-step {
+  background: #f6f7ff;
+  border: 2px solid rgb(24 5 245 / 12%);
+  border-radius: 20px;
+  padding: 1.3rem 1.15rem;
+}
+
+.outreach-step-n {
+  display: inline-block;
+  background: var(--blue);
+  color: #fff;
+  font-weight: 950;
+  font-size: 0.85rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 10px;
+}
+
+.outreach-step h3 {
+  margin: 0.8rem 0 0;
+  font-size: 1.05rem;
+  font-weight: 900;
+}
+
+.outreach-step p {
+  margin: 0.45rem 0 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: rgb(11 14 27 / 62%);
+}
+
+.outreach-cta {
+  max-width: 1080px;
+  margin: 3rem auto 3.4rem;
+  padding: 2.6rem 1.5rem;
+  background: var(--dark);
+  border-radius: 26px;
+  text-align: center;
+  width: calc(100% - 2.5rem);
+}
+
+.outreach-cta h2 {
+  color: #fff;
+  font-size: clamp(1.6rem, 4vw, 2.3rem);
+  font-weight: 950;
+  margin: 0;
+}
+
+.outreach-cta h2 span {
+  color: var(--lime);
+}
+
+.outreach-cta p {
+  color: rgb(255 255 255 / 70%);
+  margin: 0.8rem auto 0;
+  max-width: 520px;
+  line-height: 1.6;
+}
+
+.outreach-cta-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  justify-content: center;
+  margin-top: 1.6rem;
+}
+
+.outreach-btn {
+  font-weight: 900;
+  font-size: 0.95rem;
+  padding: 0.85rem 1.5rem;
+  border-radius: 99px;
+  text-decoration: none;
+}
+
+.outreach-btn--lime {
+  background: var(--lime);
+  color: var(--dark);
+}
+
+.outreach-btn--ghost {
+  border: 2px solid rgb(255 255 255 / 35%);
+  color: #fff;
+}
+
+@media (max-width: 860px) {
+  .outreach-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .outreach-steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .outreach-hero {
+    padding-top: 2.2rem;
+  }
+  .outreach-steps-grid {
+    grid-template-columns: 1fr;
+  }
+}

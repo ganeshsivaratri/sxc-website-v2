@@ -24,6 +24,7 @@ const StudentJourney = lazy(() => import('./pages/StudentJourney'))
 const PlansBeyond = lazy(() => import('./pages/PlansBeyond'))
 const JoinNow = lazy(() => import('./pages/JoinNow'))
 const Benefits = lazy(() => import('./pages/Benefits'))
+const Outreach = lazy(() => import('./pages/Outreach'))
 const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'))
 const RefundPolicy = lazy(() => import('./pages/RefundPolicy'))
 const TermsAndConditions = lazy(() => import('./pages/TermsAndConditions'))
@@ -56,6 +57,7 @@ function App() {
             <Route path="/join-now" element={<JoinNow />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
             <Route path="/student-benefits" element={<Benefits />} />
+            <Route path="/outreach" element={<Outreach />} />
             <Route path="/refund-policy" element={<RefundPolicy />} />
             <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
 

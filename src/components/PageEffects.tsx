@@ -52,6 +52,11 @@ const ROUTE_META: Record<string, { title: string; description: string }> = {
     description:
       'What SXC students walk away with: a live project link, your own portfolio website, an earned certificate, real team roles and Lead Intern chances.',
   },
+  '/outreach': {
+    title: 'Outreach — SXC Meets Students In Person | SintraX Creations',
+    description:
+      'SXC does not wait for students to find it. We visit colleges, talk in classrooms, meet CRs and explain everything face to face. Invite SXC to your college.',
+  },
   '/join-now': {
     title: 'Join SintraX Creations — Book Your Seat with ₹500',
     description:
