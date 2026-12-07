@@ -165,33 +165,18 @@ export const projects: Project[] = [
     images: [
       {
         src: image('sxcod5/image-1-college-memories-vision.webp'),
-        title: 'Memory Wall Vision',
-        caption: 'The platform concept and student memories experience.',
-      },
-      {
-        src: image('sxcod5/image-2-frontend-experience.webp'),
-        title: 'Frontend Experience',
-        caption: 'Responsive interface direction.',
+        title: 'Students, Memories, One Wall',
+        caption: 'Real class moments are what Memory Wall protects.',
       },
       {
         src: image('sxcod5/image-3-backend-engineering.webp'),
-        title: 'Backend Engineering',
-        caption: 'Backend services, APIs and data architecture concept.',
-      },
-      {
-        src: image('sxcod5/image-4-target-audience.webp'),
-        title: 'Target Audience',
-        caption: 'Initial reach target of 2,000 college students.',
-      },
-      {
-        src: image('sxcod5/image-5-technology-stack.webp'),
-        title: 'Technology Stack',
-        caption: 'Proposed technologies for the platform.',
+        title: 'Students Building It',
+        caption: 'The Batch 1 team builds Memory Wall in their own college lab.',
       },
       {
         src: image('sxcod5/image-6-team-community.webp'),
-        title: 'Team & Community',
-        caption: 'Student-led collaboration and community vision.',
+        title: 'The Class Community',
+        caption: 'Built for full classes and batches, with their faculty.',
       },
     ],
   },
@@ -277,33 +262,18 @@ export const projects: Project[] = [
     images: [
       {
         src: image('sxcod1/image-1-main-app.webp'),
-        title: 'Main B2B Marketplace',
-        caption: 'Retailer and supplier marketplace experience.',
+        title: 'Inside a Wholesale Godown',
+        caption: 'Real footwear wholesale - the world Padharaksha digitises.',
       },
       {
         src: image('sxcod1/image-2-bulk-ordering.webp'),
-        title: 'Product Details & Bulk Ordering',
-        caption: 'Product variants, wholesale details and bulk order flow.',
+        title: 'Students Building the Marketplace',
+        caption: 'The team builds the catalogue and bulk-ordering experience.',
       },
       {
         src: image('sxcod1/image-3-negotiation.webp'),
-        title: 'Negotiation & Deal Management',
-        caption: 'Communication and negotiation between business users.',
-      },
-      {
-        src: image('sxcod1/image-4-admin-dashboard.webp'),
-        title: 'Admin Dashboard',
-        caption: 'Platform administration and operational monitoring.',
-      },
-      {
-        src: image('sxcod1/image-5-business-analytics.webp'),
-        title: 'Business Analytics',
-        caption: 'Business performance and reporting overview.',
-      },
-      {
-        src: image('sxcod1/image-6-system-architecture.webp'),
-        title: 'System Architecture',
-        caption: 'Connected marketplace, inventory and dashboard ecosystem.',
+        title: 'Negotiation & Bulk Deals',
+        caption: 'Chat-based negotiation, the way real wholesale deals happen.',
       },
     ],
   },
@@ -391,33 +361,18 @@ export const projects: Project[] = [
     images: [
       {
         src: image('sxcod2/image-1-passenger-app.webp'),
-        title: 'Passenger App',
-        caption: 'Passenger ride discovery and booking experience.',
+        title: 'A Ride in the City',
+        caption: 'Bike-taxi rides for smaller cities.',
       },
       {
         src: image('sxcod2/image-2-captain-app.webp'),
-        title: 'Captain App',
-        caption: 'Captain availability and ride request experience.',
+        title: 'Students Building the Ride Apps',
+        caption: 'Passenger and captain apps, built side by side.',
       },
       {
         src: image('sxcod2/image-3-live-tracking.webp'),
-        title: 'Live Ride Tracking',
-        caption: 'Trip progress and location tracking.',
-      },
-      {
-        src: image('sxcod2/image-4-admindashboard.webp'),
-        title: 'Admin Dashboard',
-        caption: 'Ride operations and platform administration.',
-      },
-      {
-        src: image('sxcod2/image-5-captain-earnings.webp'),
-        title: 'Captain Earnings',
-        caption: 'Earnings and trip performance overview.',
-      },
-      {
-        src: image('sxcod2/image-6-payments-withdrawals.webp'),
-        title: 'Payments & Withdrawals',
-        caption: 'Payment and withdrawal workflows.',
+        title: 'Captains & Earnings',
+        caption: 'Captains track trips, earnings and withdrawals.',
       },
     ],
   },
@@ -505,33 +460,18 @@ export const projects: Project[] = [
     images: [
       {
         src: image('sxcod3/image-1-linker-mobile-app.webp'),
-        title: 'Linker Mobile App',
-        caption: 'Mobile rewards dashboard and user experience.',
+        title: 'Rewards on Your Phone',
+        caption: 'Tasks and rewards in one simple app.',
       },
       {
         src: image('sxcod3/image-2-task-earning.webp'),
-        title: 'Task-Based Earning',
-        caption: 'Tasks and reward earning experience.',
+        title: 'Students Building Linker',
+        caption: 'The team builds tasks, wallet and link tools.',
       },
       {
         src: image('sxcod3/image-3-wallet-withdrawals.webp'),
         title: 'Wallet & Withdrawals',
-        caption: 'Wallet balance, transactions and withdrawal flow.',
-      },
-      {
-        src: image('sxcod3/image-4-url-shortener.webp'),
-        title: 'URL Shortener',
-        caption: 'Create and manage short links.',
-      },
-      {
-        src: image('sxcod3/image-5-admin-dashboard.webp'),
-        title: 'Admin Dashboard',
-        caption: 'Link and platform administration.',
-      },
-      {
-        src: image('sxcod3/image-6-systemarchitecture.webp'),
-        title: 'System Architecture',
-        caption: 'High-level view of the connected systems.',
+        caption: 'Earnings, history and withdrawal requests, clearly shown.',
       },
     ],
   },
@@ -619,33 +559,18 @@ export const projects: Project[] = [
     images: [
       {
         src: image('sxcod4/image-1-dashboard-builder.webp'),
-        title: 'Dashboard Builder',
-        caption: 'Main workspace for creating dashboards.',
+        title: 'Dashboards That Fit',
+        caption: 'A dashboard shaped around your own data.',
       },
       {
         src: image('sxcod4/image-2-drag-drop-editor.webp'),
-        title: 'Drag & Drop Editor',
-        caption: 'Arrange and resize dashboard components.',
+        title: 'Students Building the Builder',
+        caption: 'Drag-and-drop builder, built by the student team.',
       },
       {
         src: image('sxcod4/image-3-theme-customisation.webp'),
-        title: 'Theme Customisation',
-        caption: 'Personalise dashboard appearance.',
-      },
-      {
-        src: image('sxcod4/image-4-data-integrations.webp'),
-        title: 'Data Integrations',
-        caption: 'Connect APIs and external data sources.',
-      },
-      {
-        src: image('sxcod4/image-5-user-access-control.webp'),
-        title: 'User Access Control',
-        caption: 'Manage users, teams and permissions.',
-      },
-      {
-        src: image('sxcod4/image-6-deploy-and-share.webp'),
-        title: 'Deploy & Share',
-        caption: 'Publish and share dashboards.',
+        title: 'Presenting the Work',
+        caption: 'Teams present and refine their dashboards together.',
       },
     ],
   },
