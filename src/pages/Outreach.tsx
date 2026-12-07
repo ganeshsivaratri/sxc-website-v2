@@ -10,6 +10,17 @@ import real6 from '../assets/images/outreach/real-6.webp'
 import real7 from '../assets/images/outreach/real-7.webp'
 import real8 from '../assets/images/outreach/real-8.webp'
 import real9 from '../assets/images/outreach/real-9.webp'
+import real10 from '../assets/images/outreach/real-10.webp'
+import real11 from '../assets/images/outreach/real-11.webp'
+import real12 from '../assets/images/outreach/real-12.webp'
+import real13 from '../assets/images/outreach/real-13.webp'
+import real14 from '../assets/images/outreach/real-14.webp'
+import bandImg from '../assets/images/outreach/real-band.webp'
+
+const marqueePhotos = [
+  heroImg, real1, real2, real3, real4, real5, real6, real7, real8, real9,
+  real10, real11, real12, real13, real14, bandImg,
+]
 
 const moments = [
   { img: real3, caption: 'Showing Real Projects', text: 'The SXC website and live projects, shown on the classroom projector itself.' },
@@ -21,6 +32,9 @@ const moments = [
   { img: real5, caption: 'Explaining SXC', text: 'What students build, how teams work, what they walk away with.' },
   { img: real8, caption: 'Every Doubt, Answered', text: 'Fees, time, laptops, teams — every doubt cleared before any decision.' },
   { img: real9, caption: 'Open Discussion', text: 'We stay back after the talk for one-to-one questions.' },
+  { img: real10, caption: 'With Faculty Around', text: 'Sessions happen in real class hours, with faculty present in the room.' },
+  { img: real11, caption: 'Listening First', text: 'Before we explain anything, we listen to what students actually want.' },
+  { img: real12, caption: 'Her Turn to Speak', text: 'Our student volunteer presents SXC to the class in her own words.' },
 ]
 
 const steps = [
@@ -50,6 +64,15 @@ export default function Outreach() {
         </p>
       </section>
 
+      {/* PHOTO MARQUEE */}
+      <div className="outreach-marquee" aria-hidden="true">
+        <div className="outreach-marquee-track">
+          {[...marqueePhotos, ...marqueePhotos].map((src, i) => (
+            <img key={i} src={src} alt="" loading="lazy" />
+          ))}
+        </div>
+      </div>
+
       {/* STRIP */}
       <div className="outreach-strip">
         <span>College Visits</span><i>•</i>
@@ -71,6 +94,29 @@ export default function Outreach() {
               </figcaption>
             </figure>
           ))}
+        </div>
+      </section>
+
+      {/* QUOTE BAND */}
+      <section
+        className="outreach-band"
+        style={{ backgroundImage: `url(${bandImg})` }}
+      >
+        <div className="outreach-band-inner">
+          <p className="outreach-band-quote">
+            "We explain face to face.
+            <span> That's how trust starts."</span>
+          </p>
+          <p className="outreach-band-sign">— Ganesh, Founder, SintraX Creations</p>
+        </div>
+      </section>
+
+      {/* MORE MOMENTS */}
+      <section className="outreach-moments">
+        <h2>More <span>Moments</span></h2>
+        <div className="outreach-wide-grid">
+          <img src={real13} alt="Explaining SXC to a classroom" loading="lazy" />
+          <img src={real14} alt="Answering student questions in class" loading="lazy" />
         </div>
       </section>
 
