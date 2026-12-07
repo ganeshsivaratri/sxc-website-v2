@@ -84,9 +84,9 @@ const benefits = [
   },
   {
     number: '03',
-    title: 'No laptop? Start anyway',
+    title: 'Your laptop, your build',
     description:
-      'Design, testing and documentation roles from Day 1. Coding through cloud tools.',
+      'A laptop is a must — every member builds on their own machine from Day 1. No sharing, no waiting.',
   },
 ]
 
@@ -149,7 +149,7 @@ function WhatIsSXC() {
         </div>
 
         <p className="sxc-about__description">
-          You join a team of 5, build ONE real project with a mentor,
+          You join a team of 3–4, build ONE real project with a mentor,
           deploy it live — and walk out with proof you can show anyone.
         </p>
 
